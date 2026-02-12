@@ -363,36 +363,43 @@
 
                               <div class="wow fadeInUp" data-wow-delay="0.8s">
                                    <div class="col-md-6 col-sm-6">
-                                        <label for="name">Name</label>
-                                        <input type="text" class="form-control" id="name" name="name" placeholder="Full Name">
+                                        <label for="name">Name <span style="color: red;">*</span></label>
+                                        <input type="text" class="form-control" id="name" name="name" placeholder="Full Name" required>
+                                        <small class="error-message" style="color: red; display: none;">Please enter your name</small>
                                    </div>
 
                                    <div class="col-md-6 col-sm-6">
-                                        <label for="email">Email</label>
-                                        <input type="email" class="form-control" id="email" name="email" placeholder="Your Email">
+                                        <label for="email">Email <span style="color: red;">*</span></label>
+                                        <input type="email" class="form-control" id="email" name="email" placeholder="Your Email" required>
+                                        <small class="error-message" style="color: red; display: none;">Please enter a valid email address</small>
                                    </div>
 
                                    <div class="col-md-6 col-sm-6">
-                                        <label for="date">Select Date</label>
-                                        <input type="date" name="date" value="" class="form-control">
+                                        <label for="date">Select Date <span style="color: red;">*</span></label>
+                                        <input type="date" name="date" id="appointment-date" value="" class="form-control" required>
+                                        <small class="error-message" style="color: red; display: none;">Date must be today or up to 1 month in the future</small>
                                    </div>
 
                                    <div class="col-md-6 col-sm-6">
-                                        <label for="select">Select Department</label>
-                                        <select class="form-control">
+                                        <label for="department">Select Department <span style="color: red;">*</span></label>
+                                        <select class="form-control" id="department" name="department" required>
+                                             <option value="">-- Select Department --</option>
                                              <option>General Health</option>
                                              <option>Cardiology</option>
                                              <option>Dental</option>
                                              <option>Medical Research</option>
+                                             <option>Full Body Checkup</option>
                                         </select>
+                                        <small class="error-message" style="color: red; display: none;">Please select a department</small>
                                    </div>
 
                                    <div class="col-md-12 col-sm-12">
-                                        <label for="telephone">Phone Number</label>
-                                        <input type="tel" class="form-control" id="phone" name="phone" placeholder="Phone">
+                                        <label for="telephone">Phone Number <span style="color: red;">*</span></label>
+                                        <input type="tel" class="form-control" id="phone" name="phone" placeholder="Phone" required>
+                                        <small class="error-message" style="color: red; display: none;">Please enter a valid phone number</small><br>
                                         <label for="Message">Additional Message</label>
                                         <textarea class="form-control" rows="5" id="message" name="message" placeholder="Message"></textarea>
-                                        <button type="submit" class="form-control" id="cf-submit" name="submit">Submit Button</button>
+                                        <button type="submit" class="form-control" id="cf-submit" name="submit" disabled style="opacity: 0.6; cursor: not-allowed;">Submit Button</button>
                                    </div>
                               </div>
                         </form>
